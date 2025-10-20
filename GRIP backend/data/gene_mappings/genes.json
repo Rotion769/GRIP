@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "last_updated": "2024-10-11"
+  },
+  "genes": [
+    {
+      "name": "blaTEM",
+      "antibiotics": [
+        "Ampicillin",
+        "Amoxicillin"
+      ],
+      "mechanism": "Beta-lactamase"
+    },
+    {
+      "name": "mecA",
+      "antibiotics": [
+        "Methicillin",
+        "Oxacillin"
+      ],
+      "mechanism": "PBP2a"
+    },
+    {
+      "name": "vanA",
+      "antibiotics": [
+        "Vancomycin",
+        "Teicoplanin"
+      ],
+      "mechanism": "Target alteration"
+    }
+  ]
+}

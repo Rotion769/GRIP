@@ -1,0 +1,79 @@
+{
+  "sample_name": "sample.fasta",
+  "status": "success",
+  "processing_time_seconds": 0.01,
+  "detection_method": "rule-based",
+  "genes_detected": {
+    "blaTEM": 97,
+    "mecA": 87,
+    "vanA": 91
+  },
+  "total_genes_found": 3,
+  "summary": {
+    "resistant_to": 3,
+    "total_antibiotics_tested": 9,
+    "resistance_rate": "33.3%"
+  },
+  "predictions": [
+    {
+      "antibiotic": "Ampicillin",
+      "resistant": true,
+      "genes_found": [
+        "blaTEM"
+      ],
+      "method": "rule-based"
+    },
+    {
+      "antibiotic": "Ciprofloxacin",
+      "resistant": false,
+      "genes_found": null,
+      "method": "rule-based"
+    },
+    {
+      "antibiotic": "Tetracycline",
+      "resistant": false,
+      "genes_found": null,
+      "method": "rule-based"
+    },
+    {
+      "antibiotic": "Methicillin",
+      "resistant": true,
+      "genes_found": [
+        "mecA"
+      ],
+      "method": "rule-based"
+    },
+    {
+      "antibiotic": "Vancomycin",
+      "resistant": true,
+      "genes_found": [
+        "vanA"
+      ],
+      "method": "rule-based"
+    },
+    {
+      "antibiotic": "Imipenem",
+      "resistant": false,
+      "genes_found": null,
+      "method": "rule-based"
+    },
+    {
+      "antibiotic": "Gentamicin",
+      "resistant": false,
+      "genes_found": null,
+      "method": "rule-based"
+    },
+    {
+      "antibiotic": "Erythromycin",
+      "resistant": false,
+      "genes_found": null,
+      "method": "rule-based"
+    },
+    {
+      "antibiotic": "Colistin",
+      "resistant": false,
+      "genes_found": null,
+      "method": "rule-based"
+    }
+  ]
+}

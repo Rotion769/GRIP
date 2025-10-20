@@ -1,0 +1,11 @@
+# 🧬 Antibiotic Resistance Detection Engine
+
+IBM Hackathon - Bacterial resistance detection for pancreatic infections
+
+## 🚀 Quick Start
+
+### 1. Setup
+```bash
+pip install -r requirements.txt
+python organize_project.py
+python setup_data.py

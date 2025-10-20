@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+env/
+
+# Data files (large)
+data/resistance_databases/*.fasta
+data/bacteria_genomes/**/*.fna
+*.zip
+*.tar.gz
+
+# BLAST databases
+*.nhr
+*.nin
+*.nsq
+
+# Results and logs
+logs/*.log
+data/results/*.json
+data/results/*.html
+temp/*
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Keep structure
+!**/.gitkeep
